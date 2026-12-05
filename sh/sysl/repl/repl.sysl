@@ -79,7 +79,6 @@ impl Writer for Out
 
         self.at_line_start = bytes[bytes.len - 1] == 10
     end write
-end Out
 
 /** A read-eval-print loop over `ed` and `t`, joining continuation lines in `join`.
  *

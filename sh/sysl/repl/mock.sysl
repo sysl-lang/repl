@@ -66,7 +66,6 @@ impl Terminal for MockTerminal
         self.exited += 1
 
     override columns(*self) -> usize = self.width
-end MockTerminal
 
 /** A mock terminal that will be sent `input` and writes into `output`, claiming no width. */
 mock_terminal(input: []const u8, output: []u8) -> MockTerminal =

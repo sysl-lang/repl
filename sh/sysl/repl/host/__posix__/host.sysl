@@ -67,7 +67,6 @@ impl Terminal for UnixTerminal
         if c_ioctl(1, tiocgwinsz, &size[0]) != 0 then return 0
 
         usize(size[1])
-end UnixTerminal
 
 /** The terminal on standard input and output. */
 unix_terminal() -> UnixTerminal = UnixTerminal(fd_reader(0))
