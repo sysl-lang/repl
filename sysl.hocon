@@ -3,7 +3,7 @@
 // This is the block a consumer writes to reach it:
 //
 //     dependencies {
-//       repl { git = "github.com/sysl-lang/repl", version = "0.1.0" }
+//       repl { git = "github.com/sysl-lang/repl", version = "0.1.2" }
 //     }
 //
 // The coordinate names the package, `repl`. It has two modules:
@@ -16,6 +16,6 @@
 
 package {
   name    = "repl"
-  version = "0.1.0"
+  version = "0.1.2"
   sysl    = "0.6.0"
 }

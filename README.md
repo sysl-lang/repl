@@ -30,7 +30,7 @@ Add it to your project's `package.hocon` and `sysl build` fetches it:
 
 ```
 dependencies {
-  repl { git = "github.com/sysl-lang/repl", version = "0.1.0" }
+  repl { git = "github.com/sysl-lang/repl", version = "0.1.2" }
 }
 ```
 
